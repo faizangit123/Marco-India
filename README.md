@@ -13,7 +13,7 @@ A modern, responsive business website for **Marco India**, a professional CCTV s
 
 | Service | URL |
 |---------|-----|
-| **Frontend** | [https://skill-sync-sage-nu.vercel.app/](https://marco-india.vercel.app/) |
+| **Frontend** | [Open live site ↗](https://marco-india.vercel.app/) |
 
 ---
 
@@ -146,8 +146,8 @@ A modern, responsive business website for **Marco India**, a professional CCTV s
 
 ```bash
 # Clone the repository
-git clone <repository-url>
-cd marco-india
+git clone https://github.com/faizangit123/Marco-India.git
+cd Marco-India/Frontend
 
 # Install dependencies
 npm install
